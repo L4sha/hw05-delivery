@@ -20,5 +20,5 @@ console.log(`Your order price: ${orderTotal}\n Total price: `+ orderTotal + deli
 Your order price: 246
  Total price: 2460
 
-When printing without (orderTotal + delivery) — specifically, when processing free delivery — a "0" was added to the end of the number.
+When printing without parentheses (orderTotal + delivery) — specifically, when processing free delivery — a "0" was added to the end of the number.
 */
